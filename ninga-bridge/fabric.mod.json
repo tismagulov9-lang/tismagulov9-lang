@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "optimization",
+  "version": "1.0.0",
+  "name": "Ninga Bridge",
+  "description": "Авто-приседание на краю блока по кнопке H",
+  "authors": ["devil"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/optimization/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["devil.ninga.NingaBridgeMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "1.21.11",
+    "fabric": "*"
+  }
+}
